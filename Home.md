@@ -1,6 +1,9 @@
 Welcome to the openmentoring-mobile wiki!
 
 ## Install Fdroid Server
+
+(tested on OSX)
+
 ```
 git clone https://gitlab.com/fdroid/fdroidserver.git
 cd fdroidserver
@@ -35,3 +38,7 @@ fdroid build -v -l org.iilab.openmentoring (or fdroid build -v -l org.iilab.open
 [Source](https://gitlab.com/fdroid/fdroiddata/blob/master/CONTRIBUTING.md#building-it)
 
 ## Update App
+
+Locally build and commit generated code in ```platform/android``` to ```openmentoring-mobile``` repo.
+Edit ```metadata/org.iilab.opementoring.txt```
+Follow local fdroid build instruction above to test.
