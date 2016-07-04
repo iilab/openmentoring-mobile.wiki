@@ -39,6 +39,13 @@ fdroid build -v -l org.iilab.openmentoring (or fdroid build -v -l org.iilab.open
 
 ## Update App
 
+Bump `config.xml` version.
 Locally build and commit generated code in ```platform/android``` to ```openmentoring-mobile``` repo.
-Edit ```metadata/org.iilab.opementoring.txt```
+Edit ```metadata/org.iilab.openmentoring.txt```
 Follow local fdroid build instruction above to test.
+
+## Troubleshooting
+
+Deleting the build/org.iilab.openmentoring/ folder is not enough to reset it!
+Linting errors can happen on both the platform/android/build.gradle and the platform/android/cordovaLib/build.gradle
+Totally confused about not being able to run the local build because of this ENV error: https://gitlab.com/fdroid/fdroidserver/issues/171
